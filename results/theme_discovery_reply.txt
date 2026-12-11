@@ -1,0 +1,3 @@
+gameplay_enjoyment: praise for the fun, engaging, and generally positive core gameplay experience
+lack_of_content: complaints or mentions regarding missing, delayed, or too few levels and updates
+energy_and_monetization: issues related to in-game energy systems, pricing, or aggressive monetization tactics
